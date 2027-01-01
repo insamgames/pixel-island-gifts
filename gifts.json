@@ -1,6 +1,6 @@
 {
-  "gifts":[
-    { "id": "MOMO-01", "to": "XQV638ZQ", "noads": true, "msg": "광고 제거", "details": "플레이해주셔서 감사합니다." }
-    , { "id": "INSAM-01", "to": "KAQ3-SJ4G", "noads": true, "msg": "광고 제거", "details": "플레이해주셔서 감사합니다." }
+  "gifts": [
+    { "id": "MOMO-01", "to": "XQV638ZQ", "rewards": { "noads": true }, "msg": "광고 제거", "details": "플레이해주셔서 감사합니다." },
+    { "id": "INSAM-01", "to": "KAQ3-SJ4G", "rewards": { "noads": true }, "msg": "광고 제거", "details": "플레이해주셔서 감사합니다." }
   ]
 }
